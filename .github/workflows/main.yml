@@ -140,4 +140,4 @@ jobs:
           assets+=("./release/latest-mac.yml")
           assets+=("./release/latest-linux.yml")
           tag_name="${GITHUB_REF#refs/*/}"
-          gh release create "$tag_name"   --draft=true --title "v$tag_name" "${assets[@]}"
+          gh release create "$tag_name" --draft=true --title "v$tag_name" "${assets[@]}"
